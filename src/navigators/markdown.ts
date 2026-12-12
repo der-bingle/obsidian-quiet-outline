@@ -53,9 +53,13 @@ export class MarkDownNav extends Nav {
         const cache = this.view.file && this.plugin.app.metadataCache.getFileCache(
             this.view.file,
         );
+        // The active view can still have empty data when the vault first opens.
+        const text = this.view.data || (this.view.file
+            ? await this.plugin.app.vault.cachedRead(this.view.file)
+            : "");
 
-        const headers = hasSmallHeadingBoundary(this.view.data)
-            ? (await parseMetaDataCache(this.plugin.app, this.view.data)).headings || []
+        const headers = hasSmallHeadingBoundary(text)
+            ? (await parseMetaDataCache(this.plugin.app, text)).headings || []
             : structuredClone(cache?.headings) || [];
         return headers.map(cache => ({ title: cache.heading, level: cache.level, line: cache.position.start.line, position: cache.position }));
     }

@@ -1,0 +1,427 @@
+{
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/.githooks/pre-commit": {
+    "mtime": 1781630674.367925,
+    "ast_hash": "35a4788ced6398063ee044ebc9435ad5",
+    "semantic_hash": "35a4788ced6398063ee044ebc9435ad5"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/.oxlintrc.json": {
+    "mtime": 1781630674.3686185,
+    "ast_hash": "c22b56ff5b254279de1d7d624f90958d",
+    "semantic_hash": "c22b56ff5b254279de1d7d624f90958d"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/manifest.json": {
+    "mtime": 1786028080.935235,
+    "ast_hash": "983acc5b75bfe2ddefe934a50ee32478",
+    "semantic_hash": "983acc5b75bfe2ddefe934a50ee32478"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/package.json": {
+    "mtime": 1786027987.823707,
+    "ast_hash": "bb64ce3f70c098d739286bd67fb20180",
+    "semantic_hash": "bb64ce3f70c098d739286bd67fb20180"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/scripts/check-line-endings.mjs": {
+    "mtime": 1781630674.4345767,
+    "ast_hash": "9f5e300c165af51bccae5d2046728e74",
+    "semantic_hash": "9f5e300c165af51bccae5d2046728e74"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/scripts/generate-changelog.mjs": {
+    "mtime": 1781630674.4346948,
+    "ast_hash": "718d7f9036b3260390b2020db284d8c5",
+    "semantic_hash": "718d7f9036b3260390b2020db284d8c5"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/scripts/publish.mjs": {
+    "mtime": 1781630674.4347758,
+    "ast_hash": "275c048cded2a3b256a29c2d8dffc5c2",
+    "semantic_hash": "275c048cded2a3b256a29c2d8dffc5c2"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/scripts/version-bump.mjs": {
+    "mtime": 1781630674.434855,
+    "ast_hash": "dca752ddd5cb1f107e0f63d03028b55a",
+    "semantic_hash": "dca752ddd5cb1f107e0f63d03028b55a"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/commands.ts": {
+    "mtime": 1781630674.4349954,
+    "ast_hash": "6158691aad82d977d8550a4f3f9504ba",
+    "semantic_hash": "6158691aad82d977d8550a4f3f9504ba"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/editorExt.ts": {
+    "mtime": 1781630674.4350717,
+    "ast_hash": "1029a844a461640acfc20538ea823e2a",
+    "semantic_hash": "1029a844a461640acfc20538ea823e2a"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ext-typing.d.ts": {
+    "mtime": 1781630674.4352078,
+    "ast_hash": "bfd71aca28920147f051e5c1ce7cd235",
+    "semantic_hash": "bfd71aca28920147f051e5c1ce7cd235"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/lang/helper.ts": {
+    "mtime": 1781630674.43533,
+    "ast_hash": "d337d31bc29adbe465ed2fc4f9424d8e",
+    "semantic_hash": "d337d31bc29adbe465ed2fc4f9424d8e"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/lang/locale/en.ts": {
+    "mtime": 1781630674.4354744,
+    "ast_hash": "684dae3e373b20c5635ffdeaf34a370d",
+    "semantic_hash": "684dae3e373b20c5635ffdeaf34a370d"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/lang/locale/zh-TW.ts": {
+    "mtime": 1781630674.4355726,
+    "ast_hash": "d99b4b8f4702688a7409d207554b658a",
+    "semantic_hash": "d99b4b8f4702688a7409d207554b658a"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/lang/locale/zh.ts": {
+    "mtime": 1781630674.435663,
+    "ast_hash": "8c0b850f70a29dd1f84b69187663b718",
+    "semantic_hash": "8c0b850f70a29dd1f84b69187663b718"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/navigators/base.ts": {
+    "mtime": 1781630674.4357927,
+    "ast_hash": "5c6a3fc5c2591e12c5bebbbe00b7e0d1",
+    "semantic_hash": "5c6a3fc5c2591e12c5bebbbe00b7e0d1"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/navigators/canvas.ts": {
+    "mtime": 1781630674.4359176,
+    "ast_hash": "879a6e7c7ef20e351eb71ac917c3fa73",
+    "semantic_hash": "879a6e7c7ef20e351eb71ac917c3fa73"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/navigators/embed-markdown.ts": {
+    "mtime": 1781630674.4360461,
+    "ast_hash": "e2d2768df90b6dd7e0a461b7371c3c61",
+    "semantic_hash": "e2d2768df90b6dd7e0a461b7371c3c61"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/navigators/index.ts": {
+    "mtime": 1781630674.436121,
+    "ast_hash": "fe24f0f693cde9cdf60405a98f53f1c3",
+    "semantic_hash": "fe24f0f693cde9cdf60405a98f53f1c3"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/navigators/kanban.ts": {
+    "mtime": 1781630674.436194,
+    "ast_hash": "6f5763830521a26eaa16b38fd87ecbb5",
+    "semantic_hash": "6f5763830521a26eaa16b38fd87ecbb5"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/navigators/markdown.ts": {
+    "mtime": 1781630674.4362857,
+    "ast_hash": "6f4dc37c01fbc4db6aca2e533ae3b798",
+    "semantic_hash": "6f4dc37c01fbc4db6aca2e533ae3b798"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/navigators/pdf.ts": {
+    "mtime": 1781630674.4363952,
+    "ast_hash": "f986f9c333868fc959934824b1856593",
+    "semantic_hash": "f986f9c333868fc959934824b1856593"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/parser.ts": {
+    "mtime": 1781630674.436497,
+    "ast_hash": "a3aa14de0ed4c948d9ea77b3777d322a",
+    "semantic_hash": "a3aa14de0ed4c948d9ea77b3777d322a"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/plugin.ts": {
+    "mtime": 1781630674.4366293,
+    "ast_hash": "260096550892e81f7c526af110ef55cc",
+    "semantic_hash": "260096550892e81f7c526af110ef55cc"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/settings.ts": {
+    "mtime": 1781630674.4367507,
+    "ast_hash": "ab8a50a563ee2f0053eb22f3bb7cf693",
+    "semantic_hash": "ab8a50a563ee2f0053eb22f3bb7cf693"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/store.ts": {
+    "mtime": 1781630674.4369674,
+    "ast_hash": "09e228e5a56fc571c930de300febe42a",
+    "semantic_hash": "09e228e5a56fc571c930de300febe42a"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/Button.vue": {
+    "mtime": 1781630674.4370775,
+    "ast_hash": "5db3b3d275bcfa95fe13b53afa6079c6",
+    "semantic_hash": "5db3b3d275bcfa95fe13b53afa6079c6"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/Outline.vue": {
+    "mtime": 1781630674.437188,
+    "ast_hash": "5f47d6ac951898bead8d8bae443fb7c8",
+    "semantic_hash": "5f47d6ac951898bead8d8bae443fb7c8"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/icons/ArrowCircleDownRound.vue": {
+    "mtime": 1781630674.4373047,
+    "ast_hash": "127e48787354bbb7d6079e50c97c1529",
+    "semantic_hash": "127e48787354bbb7d6079e50c97c1529"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/icons/ArrowForwardIosRound.vue": {
+    "mtime": 1781630674.4373813,
+    "ast_hash": "148149aad232924abfeb4b369585e04e",
+    "semantic_hash": "148149aad232924abfeb4b369585e04e"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/icons/LocalIcon.vue": {
+    "mtime": 1781630674.437453,
+    "ast_hash": "a8c627c21007953a3756e6eeb40dfbb4",
+    "semantic_hash": "a8c627c21007953a3756e6eeb40dfbb4"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/icons/SettingsBackupRestoreRound.vue": {
+    "mtime": 1781630674.4375312,
+    "ast_hash": "d213e83a272f95299d7beed413e2efef",
+    "semantic_hash": "d213e83a272f95299d7beed413e2efef"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/icons/index.ts": {
+    "mtime": 1781630674.4376142,
+    "ast_hash": "dec9c5fac5407139372c47191f1d3ce0",
+    "semantic_hash": "dec9c5fac5407139372c47191f1d3ce0"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/types.ts": {
+    "mtime": 1781630674.437736,
+    "ast_hash": "03c667288849f4ceac1dcda350da6609",
+    "semantic_hash": "03c667288849f4ceac1dcda350da6609"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/use-controller.ts": {
+    "mtime": 1781630674.4378397,
+    "ast_hash": "2f92a954cf78840034bdbca0ad20aa8a",
+    "semantic_hash": "2f92a954cf78840034bdbca0ad20aa8a"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/use-dnd.ts": {
+    "mtime": 1781630674.4379284,
+    "ast_hash": "bf2bebd77a966f1706b2d5ba3b07f313",
+    "semantic_hash": "bf2bebd77a966f1706b2d5ba3b07f313"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/use-expand.ts": {
+    "mtime": 1781630674.4380465,
+    "ast_hash": "90dc19c14e752ed4b5b54cb615d120d4",
+    "semantic_hash": "90dc19c14e752ed4b5b54cb615d120d4"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/use-heading-renderer.ts": {
+    "mtime": 1781632011.8292706,
+    "ast_hash": "dcfe07ddf51be3a2a6e133666c9c5135",
+    "semantic_hash": "dcfe07ddf51be3a2a6e133666c9c5135"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/use-popover.ts": {
+    "mtime": 1781630674.43857,
+    "ast_hash": "74fa49e8b2a99ea1f00955c1eeb8ed58",
+    "semantic_hash": "74fa49e8b2a99ea1f00955c1eeb8ed58"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/use-search.ts": {
+    "mtime": 1781632011.8294554,
+    "ast_hash": "ecb0009e866e19fc776e8f9ebd3f7d6a",
+    "semantic_hash": "ecb0009e866e19fc776e8f9ebd3f7d6a"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/use-theme.ts": {
+    "mtime": 1781630674.4388988,
+    "ast_hash": "a2e9d9b2783f5c190e9dc3e735a9a643",
+    "semantic_hash": "a2e9d9b2783f5c190e9dc3e735a9a643"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/use-tree.ts": {
+    "mtime": 1781630674.439004,
+    "ast_hash": "7a6496d534a912ca4b4b80b0bfa92368",
+    "semantic_hash": "7a6496d534a912ca4b4b80b0bfa92368"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/utils.ts": {
+    "mtime": 1781630674.439091,
+    "ast_hash": "34d016b027e02b3bf94bec1cd2b6a351",
+    "semantic_hash": "34d016b027e02b3bf94bec1cd2b6a351"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/ui/view.ts": {
+    "mtime": 1781630674.439191,
+    "ast_hash": "1834026e8dbc795ee9a3cd6b79206846",
+    "semantic_hash": "1834026e8dbc795ee9a3cd6b79206846"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/utils/data-manager.ts": {
+    "mtime": 1781630674.439315,
+    "ast_hash": "12a30aa90c7728198404fa69b7d5139d",
+    "semantic_hash": "12a30aa90c7728198404fa69b7d5139d"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/utils/debounce.ts": {
+    "mtime": 1781630674.4393883,
+    "ast_hash": "dd1e822ee307aed271411a48e1ac953d",
+    "semantic_hash": "dd1e822ee307aed271411a48e1ac953d"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/utils/diff.ts": {
+    "mtime": 1781630674.4394772,
+    "ast_hash": "a430f3bdb10069861842d996271c5b61",
+    "semantic_hash": "a430f3bdb10069861842d996271c5b61"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/utils/event-bus.ts": {
+    "mtime": 1781630674.4395509,
+    "ast_hash": "67fa2f11997b0a629c75a634118fabe1",
+    "semantic_hash": "67fa2f11997b0a629c75a634118fabe1"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/utils/heading.ts": {
+    "mtime": 1781630674.4396408,
+    "ast_hash": "c75a51c9eb03eb3c5a7b7e05d10699db",
+    "semantic_hash": "c75a51c9eb03eb3c5a7b7e05d10699db"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/utils/helper.ts": {
+    "mtime": 1781630674.4397116,
+    "ast_hash": "88f3be33f7936522e9ad4ca6d61ce684",
+    "semantic_hash": "88f3be33f7936522e9ad4ca6d61ce684"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/utils/html.ts": {
+    "mtime": 1781630674.4397833,
+    "ast_hash": "91020832c84755b65f19bb832665bc44",
+    "semantic_hash": "91020832c84755b65f19bb832665bc44"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/utils/inline-callout.ts": {
+    "mtime": 1781632011.829616,
+    "ast_hash": "d4f10b64e103cdbf50004680e8bb57d3",
+    "semantic_hash": "d4f10b64e103cdbf50004680e8bb57d3"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/utils/md-process.ts": {
+    "mtime": 1781630674.439874,
+    "ast_hash": "99ea7f9e5459643a6e7c5554c77b1fba",
+    "semantic_hash": "99ea7f9e5459643a6e7c5554c77b1fba"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/utils/menu.ts": {
+    "mtime": 1781630674.4399476,
+    "ast_hash": "aa6fe17f09af519696879f89e2613bba",
+    "semantic_hash": "aa6fe17f09af519696879f89e2613bba"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/utils/modal.ts": {
+    "mtime": 1781630674.440047,
+    "ast_hash": "cb669c7bdc5118ec3152efa76a6643e3",
+    "semantic_hash": "cb669c7bdc5118ec3152efa76a6643e3"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/utils/promise.ts": {
+    "mtime": 1781630674.440125,
+    "ast_hash": "7bfccc0545e28904f8573082e069cdfb",
+    "semantic_hash": "7bfccc0545e28904f8573082e069cdfb"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/utils/update-heading-links.ts": {
+    "mtime": 1781630674.440226,
+    "ast_hash": "c8de120e46ba120c627581113457a009",
+    "semantic_hash": "c8de120e46ba120c627581113457a009"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/src/utils/use.ts": {
+    "mtime": 1781630674.440319,
+    "ast_hash": "02f9baf3f539df23674f88b7def2ec75",
+    "semantic_hash": "02f9baf3f539df23674f88b7def2ec75"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/tsconfig.app.json": {
+    "mtime": 1781630674.4403918,
+    "ast_hash": "653dca45dcbadab34e2d69e3c306fcab",
+    "semantic_hash": "653dca45dcbadab34e2d69e3c306fcab"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/tsconfig.json": {
+    "mtime": 1781630674.440469,
+    "ast_hash": "52f0ca09b5ecd9179b3dfeedd4b14e5f",
+    "semantic_hash": "52f0ca09b5ecd9179b3dfeedd4b14e5f"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/tsconfig.node.json": {
+    "mtime": 1781630674.440537,
+    "ast_hash": "804031be100b4b274eaae8fdaa81b5b0",
+    "semantic_hash": "804031be100b4b274eaae8fdaa81b5b0"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/versions.json": {
+    "mtime": 1781632415.0344846,
+    "ast_hash": "b409e92d62b5f8a7337cff8d294afa7b",
+    "semantic_hash": "b409e92d62b5f8a7337cff8d294afa7b"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/vite.config.ts": {
+    "mtime": 1781630674.4406896,
+    "ast_hash": "f82498bd57fcffec5a56df5c952361fb",
+    "semantic_hash": "f82498bd57fcffec5a56df5c952361fb"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/.github/FUNDING.yml": {
+    "mtime": 1781630674.3680584,
+    "ast_hash": "0b7fdba0260a9dbd39225d42e12c7aa2",
+    "semantic_hash": "0b7fdba0260a9dbd39225d42e12c7aa2"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/.github/workflows/changelog.yml": {
+    "mtime": 1781630674.3681984,
+    "ast_hash": "b4350fe7b1c91641ca4e819b9fa583e8",
+    "semantic_hash": "b4350fe7b1c91641ca4e819b9fa583e8"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/.github/workflows/manual-release.yaml": {
+    "mtime": 1781632185.7367227,
+    "ast_hash": "84de114d0d34124cc7a7cfd612645374",
+    "semantic_hash": "84de114d0d34124cc7a7cfd612645374"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/.github/workflows/release.yml": {
+    "mtime": 1781630674.3682985,
+    "ast_hash": "1578145975fada5a743072182c2ad3eb",
+    "semantic_hash": "1578145975fada5a743072182c2ad3eb"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/AGENTS.md": {
+    "mtime": 1785859093.475038,
+    "ast_hash": "ddf03a7cdd08a75283d5d250c669742d",
+    "semantic_hash": "ddf03a7cdd08a75283d5d250c669742d"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/CHANGELOG.md": {
+    "mtime": 1781630674.3687744,
+    "ast_hash": "c7a17b40bcd001557cca96c67d995c39",
+    "semantic_hash": "c7a17b40bcd001557cca96c67d995c39"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/README-CN.md": {
+    "mtime": 1781630674.369032,
+    "ast_hash": "abf221e3583af2ac0d24cdabf6d5cd02",
+    "semantic_hash": "abf221e3583af2ac0d24cdabf6d5cd02"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/README.md": {
+    "mtime": 1781630674.3691692,
+    "ast_hash": "9ec25d6b008171ee4c8d30c17f99c6bf",
+    "semantic_hash": "9ec25d6b008171ee4c8d30c17f99c6bf"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/public/auto_expand.gif": {
+    "mtime": 1781630674.3810585,
+    "ast_hash": "88a20a0fb2087ff9f8ecb1f3a7e639c1",
+    "semantic_hash": "88a20a0fb2087ff9f8ecb1f3a7e639c1"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/public/cross_syntax.png": {
+    "mtime": 1781630674.3816237,
+    "ast_hash": "c1c440d60c15057623f6f5b6d9cc9ce1",
+    "semantic_hash": "c1c440d60c15057623f6f5b6d9cc9ce1"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/public/default-level.gif": {
+    "mtime": 1781630674.38675,
+    "ast_hash": "a9970b781ccd06ce9f636cc34dc1d3ca",
+    "semantic_hash": "a9970b781ccd06ce9f636cc34dc1d3ca"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/public/drag.gif": {
+    "mtime": 1781630674.3889983,
+    "ast_hash": "5c8502feb34337e5dde3bb521a983192",
+    "semantic_hash": "5c8502feb34337e5dde3bb521a983192"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/public/hide_irrelevant.gif": {
+    "mtime": 1781630674.3928328,
+    "ast_hash": "4a9c8697d84f12e9c40f2593c2e02f4e",
+    "semantic_hash": "4a9c8697d84f12e9c40f2593c2e02f4e"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/public/markdown.gif": {
+    "mtime": 1781630674.39518,
+    "ast_hash": "3f0963d5778c10326c9ef38996499168",
+    "semantic_hash": "3f0963d5778c10326c9ef38996499168"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/public/nav_in_canvas.gif": {
+    "mtime": 1781630674.4048302,
+    "ast_hash": "980a386f2291d10df11ba683a42a8a28",
+    "semantic_hash": "980a386f2291d10df11ba683a42a8a28"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/public/notquiet.gif": {
+    "mtime": 1781630674.4090447,
+    "ast_hash": "dead9f15742860b84e569fdda76aac34",
+    "semantic_hash": "dead9f15742860b84e569fdda76aac34"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/public/popover.gif": {
+    "mtime": 1781630674.4110773,
+    "ast_hash": "c7b21231ef0956f59342bf7a921e9d09",
+    "semantic_hash": "c7b21231ef0956f59342bf7a921e9d09"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/public/quiet.gif": {
+    "mtime": 1781630674.4144912,
+    "ast_hash": "b7820e4a744a773bbd0bf1bd8980fda0",
+    "semantic_hash": "b7820e4a744a773bbd0bf1bd8980fda0"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/public/regex_search.gif": {
+    "mtime": 1781630674.4186435,
+    "ast_hash": "817b55880455eb4241bd11a970b2bdfc",
+    "semantic_hash": "817b55880455eb4241bd11a970b2bdfc"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/public/search.gif": {
+    "mtime": 1781630674.4201143,
+    "ast_hash": "77d84c8ea565003d6878c9669733b71e",
+    "semantic_hash": "77d84c8ea565003d6878c9669733b71e"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/public/switch.gif": {
+    "mtime": 1781630674.4219582,
+    "ast_hash": "12651f54121bb982e6b72277b54d1401",
+    "semantic_hash": "12651f54121bb982e6b72277b54d1401"
+  },
+  "/Users/luke/Code/obsidian/obsidian-quiet-outline/public/vim_like.mp4": {
+    "mtime": 1781630674.4340186,
+    "ast_hash": "49aec28f6bf1c601547938fcedd8bf2c",
+    "semantic_hash": "49aec28f6bf1c601547938fcedd8bf2c"
+  }
+}

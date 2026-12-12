@@ -368,11 +368,9 @@ settings:
     white-space: nowrap;
     padding: 0.2em 0.6em;
 }
-.quiet-outline a:not(.tag) {
-    color: var(--link-external-color);
-}
-.quiet-outline span.internal-link {
-    color: var(--link-color);
+.quiet-outline .n-tree-node-content__text a:not(.tag),
+.quiet-outline .n-tree-node-content__text span.internal-link {
+    color: inherit;
 }
 
 .quiet-outline mark {
